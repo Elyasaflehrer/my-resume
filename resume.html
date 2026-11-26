@@ -115,20 +115,21 @@ a:hover {
 <div class="section">
   <h2>SUMMARY</h2>
   <p class="summary">
-    Cloud Infrastructure & Platform Engineer specializing in Golang, Kubernetes, and GitOps, with a strong background in building scalable SaaS and banking systems. Proven experience in automating CI/CD pipelines and improving reliability with measurable results. Currently developing expertise in AI and LLM-based systems through hands-on projects, focusing on LangChain, RAG, and agent-based architectures. Combines solid DevOps foundations with a growing focus on AI-driven development. Known for solving complex problems, collaborating across teams, and driving operational excellence. Professional recommendations on LinkedIn highlight expertise in DevOps, cloud infrastructure, and team-oriented development.
+    Cloud Infrastructure &amp; Platform Engineer with 4+ years building Kubernetes and AWS systems for banking and SaaS platforms. Experienced in Terraform/Terragrunt IaC, ArgoCD GitOps, and Golang — with hands-on experience designing and shipping AI-driven platforms.
   </p>
 </div>
 
 <!-- TECHNICAL SKILLS -->
 <div class="section skills">
   <h2>TECHNICAL SKILLS</h2>
-  <p><strong>AI & LLM Engineering:</strong> LangChain, RAG, ReAct, LangGraph, LangSmith, LLM integrations (APIs, tools, workflow automation)</p>
+  <p><strong>AI & LLM Engineering:</strong> LangChain, RAG, ReAct, LangGraph, LangSmith, LLM integrations (APIs, tools, workflow automation), provider-agnostic LLM design, Twilio SMS integration</p>
   <p><strong>DevOps &amp; Cloud:</strong> AWS (EC2, S3, IAM, VPC, EKS, Route 53, ELB), Kubernetes, OpenShift, Helm, Terraform</p>
   <p><strong>CI/CD &amp; Automation:</strong> Jenkins, ArgoCD, GitOps, Nexus, JFrog Artifactory, VMware</p>
   <p><strong>Containerization:</strong> Docker, Podman</p>
   <p><strong>Security &amp; Observability:</strong> Aqua Security, Sosivio, Ansible</p>
   <p><strong>Version Control:</strong> Git, Bitbucket</p>
-  <p><strong>Languages &amp; Scripting:</strong> C, Python, Golang (concurrency, goroutines, channels, multithreading, interfaces, context), C#, Java, Bash</p>
+  <p><strong>Backend &amp; APIs:</strong> Fastify, REST API design, Prisma ORM, Supabase Auth (JWT/RBAC), Redis (BullMQ job queues)</p>
+  <p><strong>Languages &amp; Scripting:</strong> TypeScript, Node.js, Golang (concurrency, goroutines, channels, multithreading, interfaces, context), Python, C, C#, Java, Bash</p>
 </div>
 
 <!-- PROFESSIONAL EXPERIENCE -->
@@ -137,14 +138,26 @@ a:hover {
 
   <div class="item">
     <div class="item-header">
+      <span>DevOps &amp; Software Engineer</span>
+      <span class="item-date">2026 - Present</span>
+    </div>
+    <div class="item-sub">Mobileye</div>
+    <ul>
+      <li>Engineered a Kubernetes-native agent orchestration system in Go and Python to automate Jira ticket resolution, implementing parallel queue processing, one active run per ticket, and recovery across restarts.</li>
+      <li>Maintained core DevOps infrastructure—including Kubernetes clusters, Vault, Artifactory, and CI/CD pipelines (Jenkins, GitLab CI, Argo Workflows)—supporting hundreds of developers while standardizing delivery via GitOps, ingress routing, and Vault-managed secrets.</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <div class="item-header">
       <span>Cloud Infrastructure & Golang Developer</span>
       <span class="item-date">2025 - 2026</span>
     </div>
     <div class="item-sub">Raftt | <a href="https://www.raftt.io/" target="_blank" rel="noopener noreferrer">raftt.io</a></div>
     <ul>
-      <li>Built and managed the SaaS platform infrastructure on AWS, deploying EKS clusters with Route 53, ELB, and IAM, fully automated using Terraform, improving deployment speed and platform reliability.</li>
-      <li>Developed a Kubernetes Operator in Golang using Operator SDK to automate deployments, enabling efficient, reliable, and repeatable cluster operations.</li>
-      <li>Enhanced backend performance by resolving critical Golang bugs and implementing multithreaded design, improving deployment speed and stability.</li>
+      <li>Automated AWS EKS infrastructure provisioning using Terraform — fully codifying cluster configuration to ensure consistent, repeatable deployments across the SaaS platform.</li>
+      <li>Built a Kubernetes Operator in Golang (Operator SDK) that automated deployment lifecycles, replacing manual procedures with reliable, repeatable cluster operations.</li>
+      <li>Resolved critical Golang concurrency bugs and redesigned multithreaded execution paths, improving backend stability and deployment reliability.</li>
     </ul>
   </div>
 
@@ -155,9 +168,9 @@ a:hover {
     </div>
     <div class="item-sub">Bank Leumi of Israel</div>
     <ul>
-      <li>Developed Jenkins shared libraries to standardize CI/CD pipelines, reducing manual effort and accelerating delivery.</li>
-      <li>Defined branch strategy and automated promotion workflows to streamline deployments from development to production.</li>
-      <li>Built a TypeScript-based code generator to automate repetitive tasks, accelerating development by 90% and reducing errors.</li>
+      <li>Authored Jenkins shared libraries that standardized CI/CD pipelines across the engineering organization, reducing manual effort and simplifying pipeline maintenance.</li>
+      <li>Designed and automated a branch promotion strategy, standardizing the path from development to production and reducing deployment inconsistencies.</li>
+      <li>Built a TypeScript code generator that automated repetitive development tasks, accelerating development by 90% and reducing human error.</li>
     </ul>
   </div>
 
@@ -169,13 +182,42 @@ a:hover {
     <div class="item-sub">Discount Bank of Israel (via Cloud-Castles)</div>
     <ul>
       <li>Architected and managed multiple Kubernetes/OpenShift clusters across test, staging, and production, achieving 99.9% uptime.</li>
-      <li>Led CI/CD pipelines using Jenkins and ArgoCD, enabling reliable, repeatable deployments.</li>
-      <li>Automated cluster provisioning with Kubernetes Operators, reducing manual errors and improving consistency.</li>
-      <li>Migrated applications from Windows/Linux servers to Kubernetes/OpenShift, enhancing scalability and operational efficiency.</li>
-      <li>Collaborated with security teams integrating Aqua Security, Sosivio, and Ansible to maintain secure production environments.</li>
-      <li>Project success led to a presentation at the Redhat 2024 event.</li>
+      <li>Designed CI/CD pipelines using Jenkins and ArgoCD, enabling reliable, repeatable deployments across all environments.</li>
+      <li>Automated cluster provisioning using Kubernetes Operators, reducing manual errors and improving operational consistency.</li>
+      <li>Migrated applications from Windows/Linux servers to Kubernetes/OpenShift, improving scalability and reducing infrastructure overhead.</li>
+      <li>Integrated Aqua Security, Sosivio, and Ansible in coordination with security teams, maintaining secure and compliant production environments.</li>
+      <li>Presented the infrastructure work at RedHat 2024, invited following the project's impact on platform scalability and reliability.</li>
     </ul>
   </div>
+</div>
+
+<!-- PERSONAL PROJECTS -->
+<div class="section">
+  <h2>PERSONAL PROJECTS</h2>
+
+  <div class="item">
+    <div class="item-header">
+      <span>Cloud Infrastructure Engineer — InfinanceX</span>
+      <span class="item-date">2025 - 2026</span>
+    </div>
+    <div class="item-sub">Crypto payment processing platform</div>
+    <ul>
+      <li>Architected a multi-account AWS infrastructure (Management, Shared-Services, Dev) for a crypto payment platform using Terragrunt, deploying isolated per-instance EKS clusters with centralized DNS, TLS certificates, and secrets management.</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <div class="item-header">
+      <span>AI Platform Engineer — ReportLoop</span>
+      <span class="item-date">2025 - 2026</span>
+    </div>
+    <div class="item-sub">AI-powered SMS reporting platform</div>
+    <ul>
+      <li>Engineered a multi-channel (SMS + WhatsApp) reporting platform where async conversation state flows across four BullMQ/Redis workers with distributed locking — Anthropic Claude extracts structured answers from freeform replies, designed for 300+ users and 100+ groups.</li>
+      <li>Secured with multi-role RBAC (admin/manager/viewer/participant) and JWT auth via Supabase.</li>
+    </ul>
+  </div>
+
 </div>
 
 <!-- EDUCATION -->
