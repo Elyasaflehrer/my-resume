@@ -103,7 +103,7 @@ a:hover {
 <!-- HEADER -->
 <div class="header">
   <h1>Elyasaf Lehrer</h1>
-  <h3>Site Reliability Engineer | DevOps Engineer | Cloud Infrastructure | Golang Developer</h3>
+  <h3>Senior DevOps Engineer | Cloud Infrastructure | Software Developer</h3>
   <div class="contact">
     Israel | +972584891959 | 0548491959l@gmail.com |
     <a href="https://www.linkedin.com/in/elyasaf-lehrer/" target="_blank" rel="noopener noreferrer">linkedin.com/in/elyasaf-lehrer/</a>
@@ -123,8 +123,8 @@ a:hover {
 <div class="section skills">
   <h2>TECHNICAL SKILLS</h2>
   <p><strong>AI & LLM Engineering:</strong> LangChain, RAG, ReAct, LangGraph, LangSmith, LLM integrations (APIs, tools, workflow automation), provider-agnostic LLM design, Twilio SMS integration</p>
-  <p><strong>DevOps &amp; Cloud:</strong> AWS (EC2, S3, IAM, VPC, EKS, Route 53, ELB), Kubernetes, OpenShift, Helm, Terraform</p>
-  <p><strong>CI/CD &amp; Automation:</strong> Jenkins, ArgoCD, GitOps, Nexus, JFrog Artifactory, VMware</p>
+  <p><strong>DevOps &amp; Cloud:</strong> AWS (EC2, S3, IAM, VPC, EKS, Route 53, ELB), Kubernetes, OpenShift, Helm, Terraform, Terragrunt, Vault</p>
+  <p><strong>CI/CD &amp; Automation:</strong> Jenkins, GitLab CI, ArgoCD, Argo Workflows, GitOps, Nexus, JFrog Artifactory, VMware</p>
   <p><strong>Containerization:</strong> Docker, Podman</p>
   <p><strong>Security &amp; Observability:</strong> Aqua Security, Sosivio, Ansible</p>
   <p><strong>Version Control:</strong> Git, Bitbucket</p>
@@ -138,13 +138,13 @@ a:hover {
 
   <div class="item">
     <div class="item-header">
-      <span>DevOps &amp; Software Engineer</span>
+      <span>Senior DevOps &amp; Software Engineer</span>
       <span class="item-date">2026 - Present</span>
     </div>
     <div class="item-sub">Mobileye</div>
     <ul>
-      <li>Engineered a Kubernetes-native agent orchestration system in Go and Python to automate Jira ticket resolution, implementing parallel queue processing, one active run per ticket, and recovery across restarts.</li>
-      <li>Maintained core DevOps infrastructure—including Kubernetes clusters, Vault, Artifactory, and CI/CD pipelines (Jenkins, GitLab CI, Argo Workflows)—supporting hundreds of developers while standardizing delivery via GitOps, ingress routing, and Vault-managed secrets.</li>
+      <li>Engineered a Kubernetes-native agent orchestration system to automate Jira ticket resolution, implementing parallel queue processing, one active run per ticket, and recovery across restarts.</li>
+      <li>Maintained and standardized core DevOps infrastructure supporting hundreds of developers — unifying CI/CD pipelines, ingress routing, and secrets management into a consistent GitOps delivery model.</li>
     </ul>
   </div>
 
@@ -155,9 +155,9 @@ a:hover {
     </div>
     <div class="item-sub">Raftt | <a href="https://www.raftt.io/" target="_blank" rel="noopener noreferrer">raftt.io</a></div>
     <ul>
-      <li>Automated AWS EKS infrastructure provisioning using Terraform — fully codifying cluster configuration to ensure consistent, repeatable deployments across the SaaS platform.</li>
-      <li>Built a Kubernetes Operator in Golang (Operator SDK) that automated deployment lifecycles, replacing manual procedures with reliable, repeatable cluster operations.</li>
-      <li>Resolved critical Golang concurrency bugs and redesigned multithreaded execution paths, improving backend stability and deployment reliability.</li>
+      <li>Automated EKS infrastructure provisioning using IaC, fully codifying cluster configuration to ensure consistent, repeatable deployments across the SaaS platform.</li>
+      <li>Built a Kubernetes Operator that automated deployment lifecycles, replacing manual procedures with reliable, repeatable cluster operations.</li>
+      <li>Resolved critical concurrency bugs and redesigned multithreaded execution paths, improving backend stability and deployment reliability.</li>
     </ul>
   </div>
 
@@ -168,9 +168,9 @@ a:hover {
     </div>
     <div class="item-sub">Bank Leumi of Israel</div>
     <ul>
-      <li>Authored Jenkins shared libraries that standardized CI/CD pipelines across the engineering organization, reducing manual effort and simplifying pipeline maintenance.</li>
+      <li>Authored CI/CD shared libraries that standardized pipelines across the engineering organization, reducing manual effort and simplifying pipeline maintenance.</li>
       <li>Designed and automated a branch promotion strategy, standardizing the path from development to production and reducing deployment inconsistencies.</li>
-      <li>Built a TypeScript code generator that automated repetitive development tasks, accelerating development by 90% and reducing human error.</li>
+      <li>Built a code generator that automated repetitive development tasks, accelerating development by 90% and reducing human error.</li>
     </ul>
   </div>
 
@@ -182,10 +182,10 @@ a:hover {
     <div class="item-sub">Discount Bank of Israel (via Cloud-Castles)</div>
     <ul>
       <li>Architected and managed multiple Kubernetes/OpenShift clusters across test, staging, and production, achieving 99.9% uptime.</li>
-      <li>Designed CI/CD pipelines using Jenkins and ArgoCD, enabling reliable, repeatable deployments across all environments.</li>
+      <li>Designed CI/CD pipelines enabling reliable, repeatable deployments across all environments.</li>
       <li>Automated cluster provisioning using Kubernetes Operators, reducing manual errors and improving operational consistency.</li>
-      <li>Migrated applications from Windows/Linux servers to Kubernetes/OpenShift, improving scalability and reducing infrastructure overhead.</li>
-      <li>Integrated Aqua Security, Sosivio, and Ansible in coordination with security teams, maintaining secure and compliant production environments.</li>
+      <li>Migrated applications from legacy servers to container orchestration, improving scalability and reducing infrastructure overhead.</li>
+      <li>Integrated security tooling in coordination with security teams, maintaining secure and compliant production environments.</li>
       <li>Presented the infrastructure work at RedHat 2024, invited following the project's impact on platform scalability and reliability.</li>
     </ul>
   </div>
@@ -213,8 +213,8 @@ a:hover {
     </div>
     <div class="item-sub">AI-powered SMS reporting platform</div>
     <ul>
-      <li>Engineered a multi-channel (SMS + WhatsApp) reporting platform where async conversation state flows across four BullMQ/Redis workers with distributed locking — Anthropic Claude extracts structured answers from freeform replies, designed for 300+ users and 100+ groups.</li>
-      <li>Secured with multi-role RBAC (admin/manager/viewer/participant) and JWT auth via Supabase.</li>
+      <li>Engineered a multi-channel (SMS + WhatsApp) reporting platform where async conversation state flows across four queue workers with distributed locking — an LLM extracts structured answers from freeform replies, designed for 300+ users and 100+ groups.</li>
+      <li>Secured with multi-role RBAC (admin/manager/viewer/participant) and JWT authentication.</li>
     </ul>
   </div>
 
